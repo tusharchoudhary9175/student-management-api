@@ -1,0 +1,57 @@
+{
+  "student": [
+    {
+      "sno": "1",
+      "name": "tushar chaudhary",
+      "fname": "satya pal singh",
+      "email": "tusharchoudhary4006@gmail.com",
+      "mnumber": "902727****",
+      "gender": "male",
+      "course": "Maths",
+      "fees": "1500",
+      "city": "Moradabad",
+      "admissiondate": "01/01/2026",
+      "id": "g3vTaKnbfzo"
+    },
+    {
+      "sno": "2",
+      "name": "rid",
+      "fname": "raj singh",
+      "email": "rid@gmail.com",
+      "mnumber": "N/A",
+      "gender": "female",
+      "course": "chemistry",
+      "fees": "1000",
+      "city": "Moradabad",
+      "admissiondate": "2026-07-01",
+      "id": "aS8ph1i9xK0"
+    },
+    {
+      "sno": "3",
+      "name": "abhishek nagar",
+      "fname": "rajveer singh",
+      "email": "abhisheknagar@gmail.com",
+      "mnumber": "N/A",
+      "gender": "male",
+      "course": "biology",
+      "fees": "1494",
+      "city": "rampur",
+      "admissiondate": "2026-07-01",
+      "id": "2chcCZB-T8Q"
+    },
+    {
+      "sno": "4",
+      "name": "mayank shamra",
+      "fname": "babu singh",
+      "email": "mayankSharma@gmail.com",
+      "mnumber": "N/A",
+      "gender": "male",
+      "course": "biology",
+      "fees": "1000",
+      "city": "moradabad",
+      "admissiondate": "2026-07-01",
+      "id": "9p1HjYTj8HA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
